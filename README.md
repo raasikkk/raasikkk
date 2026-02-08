@@ -10,7 +10,7 @@
 
 - 👯 I’m looking to collaborate **on open-source projects related to web development**
 
-- 🤝 2025 Goals **Learn more about Web3**
+- 🤝 2026 Goals **Learn more about Web3**
 
 - 💬 Ask me about **Frontend Web Development and software engineering**
 
