@@ -6,13 +6,13 @@
 
 - 🔭 I’m currently working on **Robosoft LLP**
 
-- 🌱 I’m currently learning **WEB development (Vue)**
+- 🌱 I’m currently learning **Devops**
 
 - 👯 I’m looking to collaborate **on open-source projects related to web development**
 
 - 🤝 2026 Goals **Learn more about Web3**
 
-- 💬 Ask me about **Frontend Web Development and software engineering**
+- 💬 Ask me about **Web Development and software engineering**
 
 - 📫 How to reach me **zhankeldiulyrasultop1@gmail.com**
 
